@@ -1,0 +1,7 @@
+<launch>
+  <!-- send table.xml to param server -->
+  <!-- Use relative path to defs so xacro resolves without needing ament package lookup -->
+  <param name="robot_description" command="$(find xacro)/xacro.py ../defs/pioneer3at.xacro" />
+
+</launch>
+

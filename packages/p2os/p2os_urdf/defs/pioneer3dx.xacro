@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+
+<robot name="pioneer3dx" xmlns:xacro="http://ros.org/wiki/xacro">
+	   
+  <!-- Use relative include so xacro can resolve dependencies without relying on ament package lookup -->
+  <xacro:include filename="pioneer3dx_body.xacro"/>
+
+</robot>

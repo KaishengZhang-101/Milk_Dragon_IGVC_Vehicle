@@ -1,0 +1,7 @@
+<launch>
+  <!-- send table.xml to param server -->
+  <!-- Use an explicit relative path to the defs directory so xacro doesn't rely on ament $(find) at runtime -->
+  <param name="robot_description" command="$(find xacro)/xacro --inorder ../defs/pioneer3dx.xacro" />
+
+</launch>
+
